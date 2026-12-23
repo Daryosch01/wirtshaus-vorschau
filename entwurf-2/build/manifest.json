@@ -1,0 +1,199 @@
+{
+  "node_modules/@fontsource/manrope/files/manrope-cyrillic-500-normal.woff": {
+    "file": "assets/manrope-cyrillic-500-normal-CNwnNrRC.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-cyrillic-500-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-cyrillic-500-normal.woff2": {
+    "file": "assets/manrope-cyrillic-500-normal-B1OEZity.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-cyrillic-500-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-cyrillic-700-normal.woff": {
+    "file": "assets/manrope-cyrillic-700-normal-7JNVKxyl.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-cyrillic-700-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-cyrillic-700-normal.woff2": {
+    "file": "assets/manrope-cyrillic-700-normal-Dw_fZAg2.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-cyrillic-700-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-cyrillic-ext-500-normal.woff": {
+    "file": "assets/manrope-cyrillic-ext-500-normal-PaLk8PaH.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-cyrillic-ext-500-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-cyrillic-ext-500-normal.woff2": {
+    "file": "assets/manrope-cyrillic-ext-500-normal-Dz8SjJZ9.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-cyrillic-ext-500-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-cyrillic-ext-700-normal.woff": {
+    "file": "assets/manrope-cyrillic-ext-700-normal-ezu7N0xg.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-cyrillic-ext-700-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-cyrillic-ext-700-normal.woff2": {
+    "file": "assets/manrope-cyrillic-ext-700-normal-cq7F7ESW.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-cyrillic-ext-700-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-greek-500-normal.woff": {
+    "file": "assets/manrope-greek-500-normal-DyxYGEtJ.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-greek-500-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-greek-500-normal.woff2": {
+    "file": "assets/manrope-greek-500-normal-GeMIHyWm.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-greek-500-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-greek-700-normal.woff": {
+    "file": "assets/manrope-greek-700-normal-DyfsrCpP.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-greek-700-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-greek-700-normal.woff2": {
+    "file": "assets/manrope-greek-700-normal-CHUG9PD8.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-greek-700-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-latin-500-normal.woff": {
+    "file": "assets/manrope-latin-500-normal-DMZssgOp.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-latin-500-normal.woff2": {
+    "file": "assets/manrope-latin-500-normal-BYYD-dBL.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-latin-700-normal.woff": {
+    "file": "assets/manrope-latin-700-normal-DGRFkw-m.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-latin-700-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-latin-700-normal.woff2": {
+    "file": "assets/manrope-latin-700-normal-BZp_XxE4.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-latin-700-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-latin-ext-500-normal.woff": {
+    "file": "assets/manrope-latin-ext-500-normal-EtoS1VaI.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-latin-ext-500-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-latin-ext-500-normal.woff2": {
+    "file": "assets/manrope-latin-ext-500-normal-dm74KBQw.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-latin-ext-500-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-latin-ext-700-normal.woff": {
+    "file": "assets/manrope-latin-ext-700-normal-eVCcYqtJ.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-latin-ext-700-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-latin-ext-700-normal.woff2": {
+    "file": "assets/manrope-latin-ext-700-normal-DYOwVNan.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-latin-ext-700-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-vietnamese-500-normal.woff": {
+    "file": "assets/manrope-vietnamese-500-normal-DaZ8i3XM.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-vietnamese-500-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-vietnamese-500-normal.woff2": {
+    "file": "assets/manrope-vietnamese-500-normal-DCXiE_xi.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-vietnamese-500-normal.woff2"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-vietnamese-700-normal.woff": {
+    "file": "assets/manrope-vietnamese-700-normal-pt65Fn2Z.woff",
+    "src": "node_modules/@fontsource/manrope/files/manrope-vietnamese-700-normal.woff"
+  },
+  "node_modules/@fontsource/manrope/files/manrope-vietnamese-700-normal.woff2": {
+    "file": "assets/manrope-vietnamese-700-normal-CUqMx5-1.woff2",
+    "src": "node_modules/@fontsource/manrope/files/manrope-vietnamese-700-normal.woff2"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-cyrillic-500-normal.woff": {
+    "file": "assets/vollkorn-cyrillic-500-normal-tfF8KHWh.woff",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-cyrillic-500-normal.woff"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-cyrillic-500-normal.woff2": {
+    "file": "assets/vollkorn-cyrillic-500-normal-CkW_2-sw.woff2",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-cyrillic-500-normal.woff2"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-cyrillic-ext-500-normal.woff": {
+    "file": "assets/vollkorn-cyrillic-ext-500-normal-U9kXHh3u.woff",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-cyrillic-ext-500-normal.woff"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-cyrillic-ext-500-normal.woff2": {
+    "file": "assets/vollkorn-cyrillic-ext-500-normal-BOBzuIot.woff2",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-cyrillic-ext-500-normal.woff2"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-greek-500-normal.woff": {
+    "file": "assets/vollkorn-greek-500-normal-D-5xdGg1.woff",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-greek-500-normal.woff"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-greek-500-normal.woff2": {
+    "file": "assets/vollkorn-greek-500-normal-B_XWx9N6.woff2",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-greek-500-normal.woff2"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-latin-500-normal.woff": {
+    "file": "assets/vollkorn-latin-500-normal-DlSIcISQ.woff",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-latin-500-normal.woff"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-latin-500-normal.woff2": {
+    "file": "assets/vollkorn-latin-500-normal-D2zMOVYX.woff2",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-latin-500-normal.woff2"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-latin-ext-500-normal.woff": {
+    "file": "assets/vollkorn-latin-ext-500-normal-BzWqE_WR.woff",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-latin-ext-500-normal.woff"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-latin-ext-500-normal.woff2": {
+    "file": "assets/vollkorn-latin-ext-500-normal-Bqdtaiev.woff2",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-latin-ext-500-normal.woff2"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-vietnamese-500-normal.woff": {
+    "file": "assets/vollkorn-vietnamese-500-normal-DNuWDgta.woff",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-vietnamese-500-normal.woff"
+  },
+  "node_modules/@fontsource/vollkorn/files/vollkorn-vietnamese-500-normal.woff2": {
+    "file": "assets/vollkorn-vietnamese-500-normal-CaRKU05T.woff2",
+    "src": "node_modules/@fontsource/vollkorn/files/vollkorn-vietnamese-500-normal.woff2"
+  },
+  "resources/css/site.css": {
+    "file": "assets/site-MaERtAeP.css",
+    "name": "site",
+    "names": [
+      "site.css"
+    ],
+    "src": "resources/css/site.css",
+    "isEntry": true,
+    "assets": [
+      "assets/vollkorn-cyrillic-ext-500-normal-BOBzuIot.woff2",
+      "assets/vollkorn-cyrillic-ext-500-normal-U9kXHh3u.woff",
+      "assets/vollkorn-cyrillic-500-normal-CkW_2-sw.woff2",
+      "assets/vollkorn-cyrillic-500-normal-tfF8KHWh.woff",
+      "assets/vollkorn-greek-500-normal-B_XWx9N6.woff2",
+      "assets/vollkorn-greek-500-normal-D-5xdGg1.woff",
+      "assets/vollkorn-vietnamese-500-normal-CaRKU05T.woff2",
+      "assets/vollkorn-vietnamese-500-normal-DNuWDgta.woff",
+      "assets/vollkorn-latin-ext-500-normal-Bqdtaiev.woff2",
+      "assets/vollkorn-latin-ext-500-normal-BzWqE_WR.woff",
+      "assets/vollkorn-latin-500-normal-D2zMOVYX.woff2",
+      "assets/vollkorn-latin-500-normal-DlSIcISQ.woff",
+      "assets/manrope-cyrillic-ext-500-normal-Dz8SjJZ9.woff2",
+      "assets/manrope-cyrillic-ext-500-normal-PaLk8PaH.woff",
+      "assets/manrope-cyrillic-500-normal-B1OEZity.woff2",
+      "assets/manrope-cyrillic-500-normal-CNwnNrRC.woff",
+      "assets/manrope-greek-500-normal-GeMIHyWm.woff2",
+      "assets/manrope-greek-500-normal-DyxYGEtJ.woff",
+      "assets/manrope-vietnamese-500-normal-DCXiE_xi.woff2",
+      "assets/manrope-vietnamese-500-normal-DaZ8i3XM.woff",
+      "assets/manrope-latin-ext-500-normal-dm74KBQw.woff2",
+      "assets/manrope-latin-ext-500-normal-EtoS1VaI.woff",
+      "assets/manrope-latin-500-normal-BYYD-dBL.woff2",
+      "assets/manrope-latin-500-normal-DMZssgOp.woff",
+      "assets/manrope-cyrillic-ext-700-normal-cq7F7ESW.woff2",
+      "assets/manrope-cyrillic-ext-700-normal-ezu7N0xg.woff",
+      "assets/manrope-cyrillic-700-normal-Dw_fZAg2.woff2",
+      "assets/manrope-cyrillic-700-normal-7JNVKxyl.woff",
+      "assets/manrope-greek-700-normal-CHUG9PD8.woff2",
+      "assets/manrope-greek-700-normal-DyfsrCpP.woff",
+      "assets/manrope-vietnamese-700-normal-CUqMx5-1.woff2",
+      "assets/manrope-vietnamese-700-normal-pt65Fn2Z.woff",
+      "assets/manrope-latin-ext-700-normal-DYOwVNan.woff2",
+      "assets/manrope-latin-ext-700-normal-eVCcYqtJ.woff",
+      "assets/manrope-latin-700-normal-BZp_XxE4.woff2",
+      "assets/manrope-latin-700-normal-DGRFkw-m.woff"
+    ]
+  },
+  "resources/js/site.js": {
+    "file": "assets/site-BF6gsr6M.js",
+    "name": "site",
+    "src": "resources/js/site.js",
+    "isEntry": true
+  }
+}
