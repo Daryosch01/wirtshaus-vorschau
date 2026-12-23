@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Wirtshaus am See: Entwürfe im Vergleich</title>
+<title>Wirtshaus am See: Original und Entwürfe im Vergleich</title>
 <style>
 *{box-sizing:border-box}
 html,body{height:100%}
@@ -23,15 +23,17 @@ h2 a{color:inherit;display:inline-flex;align-items:center;min-height:44px;font-w
 .rahmen{position:relative;overflow:hidden;min-height:0}
 iframe{position:absolute;top:0;left:50%;border:0;background:#E9E0CD;transform-origin:0 0}
 section[hidden]{display:none}
+.zusatz{font-weight:400}
 @media(max-width:700px){
   .geraet{display:none}
   header h1{display:none}
+  .wahl button{padding:0 11px}
 }
 </style>
 </head>
 <body>
 <header>
-  <h1>Entwürfe im Vergleich</h1>
+  <h1>Vorher und nachher</h1>
   <label>Seite
     <select id="seite">
       <option value="">Startseite</option><option value="speisen-getraenke/">Karte</option><option value="veranstaltungen/">Veranstaltungen</option>
@@ -40,9 +42,10 @@ section[hidden]{display:none}
     </select>
   </label>
   <div class="wahl geraet" role="group" aria-label="Gerät"><button data-breite="1280" aria-pressed="true">Computer</button><button data-breite="390" aria-pressed="false">Handy</button></div>
-  <div class="wahl entwuerfe" role="group" aria-label="Entwurf"><button data-entwurf="0" aria-pressed="true">Entwurf 1</button><button data-entwurf="1" aria-pressed="false">2</button><button data-entwurf="2" aria-pressed="true">3</button></div>
+  <div class="wahl entwuerfe" role="group" aria-label="Fassung"><button data-entwurf="o" aria-pressed="true">Original</button><button data-entwurf="0" aria-pressed="false">Entwurf 1</button><button data-entwurf="1" aria-pressed="false">2</button><button data-entwurf="2" aria-pressed="true">3</button></div>
 </header>
 <main>
+  <section><h2><span>Original<span class="zusatz" id="zusatz"></span></span> <a href="https://www.wirtshaus-kahl.de/" target="_blank" rel="noreferrer" data-original>Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Original" data-original referrerpolicy="no-referrer"></iframe></div></section>
   <section><h2>Entwurf 1 <a href="../" target="_blank" data-link="../">Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Entwurf 1" data-basis="../"></iframe></div></section>
   <section><h2>Entwurf 2 <a href="../entwurf-2/" target="_blank" data-link="../entwurf-2/">Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Entwurf 2" data-basis="../entwurf-2/"></iframe></div></section>
   <section><h2>Entwurf 3 <a href="../entwurf-3/" target="_blank" data-link="../entwurf-3/">Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Entwurf 3" data-basis="../entwurf-3/"></iframe></div></section>
@@ -50,26 +53,37 @@ section[hidden]{display:none}
 <script>
 const $=(s)=>[...document.querySelectorAll(s)], schmal=matchMedia('(max-width:700px)');
 let breite=1280;
+/* Das Original ist eine einzige lange Seite: Die Auswahl springt dort zum passenden Abschnitt */
+const original='https://www.wirtshaus-kahl.de/', stelle={'speisen-getraenke/':'comp-l3u1jtop','veranstaltungen/':'comp-lwkdsbei1','raeume/':'comp-l3tzbu0j','gutschein/':'comp-mkljg29n','reservieren/':'comp-lwkdsbek2','kontakt/':'comp-lwkdsbek2','jobs/':'comp-ldubdz98'};
+const handy=()=>schmal.matches||breite<700;
 function masse(){$('.rahmen').forEach((r)=>{
   const w=r.clientWidth,h=r.clientHeight,f=r.firstElementChild;if(!w)return;
-  const b=schmal.matches?w:breite,s=Math.min(1,w/b);
-  f.style.width=b+'px';f.style.height=h/s+'px';f.style.transform=`scale(${s}) translateX(-50%)`;
+  const b=schmal.matches?w:breite,z=Math.min(1,w/b);
+  /* Die Handy-Ansicht von Wix ist fest 320 breit und wird auf Gerätebreite vergrößert */
+  const e='original' in f.dataset&&handy()?320:b,s=z*b/e;
+  f.style.width=e+'px';f.style.height=h/s+'px';f.style.transform=`scale(${s}) translateX(-50%)`;
 })}
+/* Geladen wird nur, was gerade zu sehen ist */
 function laden(){const s=document.getElementById('seite').value;
-  $('iframe').forEach((f)=>{f.src=f.dataset.basis+s});$('[data-link]').forEach((a)=>{a.href=a.dataset.link+s})}
+  const o=original+(handy()?'?showMobileView=true':'')+(stelle[s]?'#'+stelle[s]:'');
+  document.getElementById('zusatz').textContent=s==='impressionen/'?' (hat keine Bilderseite)':'';
+  $('iframe').forEach((f)=>{const u='original' in f.dataset?o:f.dataset.basis+s;
+    if(f.closest('section').hidden||f.dataset.jetzt===u)return;f.dataset.jetzt=u;f.src=u});
+  $('a[data-original]').forEach((a)=>{a.href=original+(stelle[s]?'#'+stelle[s]:'')});
+  $('[data-link]').forEach((a)=>{a.href=a.dataset.link+s})}
 function druecken(liste,k){liste.forEach((b)=>b.setAttribute('aria-pressed',b===k))}
 document.getElementById('seite').addEventListener('change',laden);
-$('[data-breite]').forEach((k,_,l)=>k.addEventListener('click',()=>{breite=+k.dataset.breite;druecken(l,k);masse()}));
+$('[data-breite]').forEach((k,_,l)=>k.addEventListener('click',()=>{breite=+k.dataset.breite;druecken(l,k);masse();laden()}));
 /* Am Rechner lassen sich mehrere Entwürfe zugleich zeigen, auf dem Handy immer einer */
 const wahl=$('[data-entwurf]'),an=(b)=>b.getAttribute('aria-pressed')==='true';
-function zeigen(){$('section').forEach((s,i)=>{s.hidden=!an(wahl[i])});masse()}
+function zeigen(){$('section').forEach((s,i)=>{s.hidden=!an(wahl[i])});masse();laden()}
 wahl.forEach((k)=>k.addEventListener('click',()=>{
   if(schmal.matches)druecken(wahl,k);
   else if(!an(k)||wahl.filter(an).length>1)k.setAttribute('aria-pressed',!an(k));
   zeigen()}));
-schmal.addEventListener('change',()=>{if(schmal.matches)druecken(wahl,wahl[2]);zeigen()});
-if(schmal.matches)druecken(wahl,wahl[2]);
-addEventListener('resize',masse);zeigen();laden();
+schmal.addEventListener('change',()=>{if(schmal.matches)druecken(wahl,wahl[3]);zeigen()});
+if(schmal.matches)druecken(wahl,wahl[3]);
+addEventListener('resize',masse);zeigen();
 </script>
 </body>
 </html>
