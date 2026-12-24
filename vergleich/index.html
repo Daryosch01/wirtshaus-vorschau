@@ -27,7 +27,8 @@ section[hidden]{display:none}
 @media(max-width:700px){
   .geraet{display:none}
   header h1{display:none}
-  .wahl button{padding:0 11px}
+  .wahl button{padding:0 13px}
+  .lang{display:none}
 }
 </style>
 </head>
@@ -42,13 +43,14 @@ section[hidden]{display:none}
     </select>
   </label>
   <div class="wahl geraet" role="group" aria-label="Gerät"><button data-breite="1280" aria-pressed="true">Computer</button><button data-breite="390" aria-pressed="false">Handy</button></div>
-  <div class="wahl entwuerfe" role="group" aria-label="Fassung"><button data-entwurf="o" aria-pressed="true">Original</button><button data-entwurf="0" aria-pressed="false">Entwurf 1</button><button data-entwurf="1" aria-pressed="false">2</button><button data-entwurf="2" aria-pressed="true">3</button></div>
+  <div class="wahl entwuerfe" role="group" aria-label="Fassung"><button data-entwurf="o" aria-pressed="false">Original</button><button data-entwurf="0" aria-pressed="false" aria-label="Entwurf 1"><span class=lang>Entwurf </span>1</button><button data-entwurf="1" aria-pressed="false" aria-label="Entwurf 2">2</button><button data-entwurf="2" aria-pressed="true" aria-label="Entwurf 3">3</button><button data-entwurf="3" aria-pressed="true" aria-label="Entwurf 4">4</button></div>
 </header>
 <main>
   <section><h2><span>Original<span class="zusatz" id="zusatz"></span></span> <a href="https://www.wirtshaus-kahl.de/" target="_blank" rel="noreferrer" data-original>Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Original" data-original referrerpolicy="no-referrer"></iframe></div></section>
   <section><h2>Entwurf 1 <a href="../" target="_blank" data-link="../">Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Entwurf 1" data-basis="../"></iframe></div></section>
   <section><h2>Entwurf 2 <a href="../entwurf-2/" target="_blank" data-link="../entwurf-2/">Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Entwurf 2" data-basis="../entwurf-2/"></iframe></div></section>
   <section><h2>Entwurf 3 <a href="../entwurf-3/" target="_blank" data-link="../entwurf-3/">Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Entwurf 3" data-basis="../entwurf-3/"></iframe></div></section>
+  <section><h2>Entwurf 4 <a href="../entwurf-4/" target="_blank" data-link="../entwurf-4/">Einzeln öffnen</a></h2><div class="rahmen"><iframe title="Entwurf 4" data-basis="../entwurf-4/"></iframe></div></section>
 </main>
 <script>
 const $=(s)=>[...document.querySelectorAll(s)], schmal=matchMedia('(max-width:700px)');
@@ -81,8 +83,8 @@ wahl.forEach((k)=>k.addEventListener('click',()=>{
   if(schmal.matches)druecken(wahl,k);
   else if(!an(k)||wahl.filter(an).length>1)k.setAttribute('aria-pressed',!an(k));
   zeigen()}));
-schmal.addEventListener('change',()=>{if(schmal.matches)druecken(wahl,wahl[3]);zeigen()});
-if(schmal.matches)druecken(wahl,wahl[3]);
+schmal.addEventListener('change',()=>{if(schmal.matches)druecken(wahl,wahl[4]);zeigen()});
+if(schmal.matches)druecken(wahl,wahl[4]);
 addEventListener('resize',masse);zeigen();
 </script>
 </body>
